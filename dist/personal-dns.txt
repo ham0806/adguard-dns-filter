@@ -1,5 +1,5 @@
 ! Title: ham0806 personal DNS filter
-! Description: 個人用 DNS フィルタ（iOS AdGuard Pro 向け / LINE・Yahoo! 系を許可）
+! Description: 個人用 DNS フィルタ（iOS AdGuard Pro 向け / LINE・Yahoo! 系を考慮）
 ! Homepage: https://github.com/ham0806/adguard-dns-filter
 ! Expires: 1 day
 ! License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.html>
@@ -8,18 +8,12 @@
 ! Base last modified: 2026-12-20T06:08:17+0000
 !
 ! ===== Allowlist (exceptions, higher priority than block rules) =====
-@@||line.me^
-@@||line-scdn.net^
-@@||line-apps.com^
 @@||linecorp.com^
 @@||line.biz^
 @@||line-works.com^
 @@||lycorp.co.jp^
-@@||yahoo.co.jp^
 @@||yimg.jp^
-@@||yahooapis.jp^
 @@||yconnect.jp^
-@@||paypay.ne.jp^
 @@||paypay.co.jp^
 !
 ! ===== Base rules: OISD Small =====

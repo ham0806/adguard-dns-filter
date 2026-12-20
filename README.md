@@ -1,12 +1,12 @@
 # adguard-dns-filter
 
 iOS 版 AdGuard Pro 向けの個人用 DNS フィルタです。  
-**OISD Small（広告ブロック）＋ LINE / Yahoo! 系の許可ルール＋自分用の追加ルール**を 1 本のフィルタにまとめ、GitHub Actions で毎日自動更新します。
+**OISD Small（広告ブロック）＋最小限の許可ルール＋自分用の追加ルール**を 1 本のフィルタにまとめ、GitHub Actions で毎日自動更新します。LINE / Yahoo! 系の主要サービスを壊さないよう配慮しつつ、LINE TODAY の広告や Yahoo! 広告などの広告・計測サブドメインは OISD Small にブロックさせます。
 
 - 購読 URL（公開後）:
   - `https://raw.githubusercontent.com/ham0806/adguard-dns-filter/main/dist/personal-dns.txt`
   - ミラー: `https://cdn.jsdelivr.net/gh/ham0806/adguard-dns-filter@main/dist/personal-dns.txt`
-- ルール数: 約 6.9 万件（OISD Small 約 68,800 件 + 許可ルール 13 件）  
+- ルール数: 約 6.9 万件（OISD Small 約 68,800 件 + 許可ルール 7 件）  
   iOS のローカル VPN 拡張は合計 50 万ルール前後で不安定になると言われているため、この規模なら余裕があります。
 
 ## 構成
@@ -88,7 +88,8 @@ example.jp
 - このリポジトリは **public** である必要があります（private リポジトリの raw URL は AdGuard Pro から認証なしで取得できないため）
 - リポジトリ名やアカウント名を変えた場合は、`config.json` の `homepage` と README の URL を更新してください
 - 上流リストの取得に失敗した場合（OISD 側の障害・形式変更など）はワークフローが失敗し、直前の `dist/personal-dns.txt` がそのまま残ります
-- OISD Small は LINE / Yahoo! の一部サブドメイン（例: `a.line.me`、`crs-event.line.me`、`ad.line-scdn.net`、`ts.line-apps.com`、`telemetry.paypay.ne.jp`、`am.yahoo.co.jp` など）もブロック対象に含みます。`allowlist.txt` の例外ルールでこれらを許可しています
+- OISD Small は LINE TODAY の広告配信 `a.line.me` や `yads.yjtag.yahoo.co.jp` などの広告・計測サブドメインをブロック対象に含みます。現在の `allowlist.txt` は OISD にブロックルールがないドメインだけを残しているため、これらの広告・計測ルールは打ち消しません
+- LINE / Yahoo! の主要機能に問題が出た場合は、ブロックされたドメインを DNS ログで確認し、`src/allowlist.txt` に追加してください（親ドメインを追加すると配下の広告・計測ルールも許可されるので、可能なら必要なサブドメインだけを追加する）
 
 ## ライセンス
 

@@ -179,7 +179,7 @@ def render_filter(
     base = config.get("base")
     lines = [
         f"! Title: {config['title']}",
-        "! Description: 個人用 DNS フィルタ（iOS AdGuard Pro 向け / LINE・Yahoo! 系を許可）",
+        "! Description: 個人用 DNS フィルタ（iOS AdGuard Pro 向け / LINE・Yahoo! 系を考慮）",
         f"! Homepage: {config['homepage']}",
         "! Expires: 1 day",
         "! License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.html>",

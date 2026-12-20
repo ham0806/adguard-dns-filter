@@ -1,20 +1,18 @@
-# LINE / Yahoo! 系をブロック対象から除外する許可リスト
+# ブロック対象から除外する許可リスト
 # 1 行に 1 ドメイン。指定したドメインとそのサブドメインがすべて許可される。
-# 追加・削除したら main ブランチへ push すると GitHub Actions が再生成する。
+#
+# OISD Small の広告・計測ルールを打ち消さないよう、現在 OISD 側に
+# ブロックルールがないドメインだけを「将来の誤ブロック保険」として残している。
+# LINE TODAY の広告（a.line.me）や Yahoo! 広告（yads 等）は OISD 側でブロックさせる。
+# LINE / Yahoo! の主要機能に問題が出た場合だけ、該当ドメインをここに追加する。
 
 # LINE
-line.me
-line-scdn.net
-line-apps.com
 linecorp.com
 line.biz
 line-works.com
 lycorp.co.jp
 
 # Yahoo! JAPAN / PayPay
-yahoo.co.jp
 yimg.jp
-yahooapis.jp
 yconnect.jp
-paypay.ne.jp
 paypay.co.jp
