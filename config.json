@@ -1,0 +1,12 @@
+{
+  "title": "ham0806 personal DNS filter",
+  "homepage": "https://github.com/ham0806/adguard-dns-filter",
+  "output": "dist/personal-dns.txt",
+  "base": {
+    "name": "OISD Small",
+    "url": "https://small.oisd.nl/",
+    "homepage": "https://oisd.nl",
+    "license": "GPL-3.0",
+    "license_url": "https://github.com/sjhgvr/oisd/blob/main/LICENSE"
+  }
+}

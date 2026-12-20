@@ -1,0 +1,50 @@
+name: Build personal DNS filter
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "config.json"
+      - "src/**"
+      - "build.py"
+      - "tests/**"
+      - ".github/workflows/build.yml"
+  schedule:
+    # 毎日 05:00 JST (20:00 UTC)
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-filter
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build filter
+        run: python build.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- dist/personal-dns.txt; then
+            echo "No changes in dist/personal-dns.txt"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/personal-dns.txt
+          git commit -m "chore: rebuild personal DNS filter"
+          git push
