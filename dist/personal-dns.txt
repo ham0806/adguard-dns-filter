@@ -5,16 +5,59 @@
 ! License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.html>
 ! Base: OISD Small <https://oisd.nl>
 ! Base license: GPL-3.0 <https://github.com/sjhgvr/oisd/blob/main/LICENSE>
-! Base last modified: 2026-12-30T19:07:00+0000
+! Base last modified: 2026-12-31T02:10:09+0000
 !
 ! ===== Allowlist (exceptions, higher priority than block rules) =====
 @@||linecorp.com^
 @@||line.biz^
 @@||line-works.com^
 @@||lycorp.co.jp^
-@@||yimg.jp^
+@@||s.yimg.jp^
 @@||yconnect.jp^
 @@||paypay.co.jp^
+!
+! ===== Custom blocklist =====
+||ad.doubleclick.net^
+||adtrafficquality.google^
+||adservice.google.com^
+||adservice.google.co.jp^
+||googletagservices.com^
+||irosig.io^
+||yads.c.yimg.jp^
+||flux-cdn.com^
+||adtdp.com^
+||amoad.com^
+||uncn.jp^
+||ladsp.com^
+||adingo.jp^
+||microad.jp^
+||gssprt.jp^
+||miyuki-web.net^
+||i-mobile.co.jp^
+||impact-ad.jp^
+||im-apps.net^
+||rise.enhance.co.jp^
+||static-rise.enhance.co.jp^
+||cs.fluctssp.smt.docomo.ne.jp^
+||nexx360.io^
+||sparteo.com^
+||adnxs.com^
+||smadex.com^
+||rubiconproject.com^
+||rtbhouse.com^
+||intentiq.com^
+||springserve.com^
+||jp1media.com^
+||ust-ad.com^
+||goldspotmedia.com^
+||ltmsphrcl.net^
+||rtb.mx^
+||csdata3.com^
+||analytics.twitter.com^
+||aax-eu.amazon-adsystem.com^
+||s.amazon-adsystem.com^
+||s.c.appier.net^
+||pubmatic.bbvms.com^
 !
 ! ===== Base rules: OISD Small =====
 ||0-02.net^
@@ -266,6 +309,7 @@
 ||10b68222ab.com^
 ||10bet.com^
 ||10dc04504e.com^
+||10e7c46519.com^
 ||10eni3ogoo.com^
 ||10f8fc8a55.com^
 ||10q6e9ne5.de^
@@ -2132,7 +2176,6 @@
 ||6aontlsdf.com^
 ||6aoodbdx94.com^
 ||6aqqzbehy.com^
-||6b2e6fbd65.10e7c46519.com^
 ||6b8emvi3ya.com^
 ||6b9wbbjf5s.com^
 ||6bby3wbhpm4rw2v59.cyou^

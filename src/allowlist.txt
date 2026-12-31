@@ -13,6 +13,8 @@ line-works.com
 lycorp.co.jp
 
 # Yahoo! JAPAN / PayPay
-yimg.jp
+# yimg.jp 全体を許可すると yads.c.yimg.jp（Yahoo! 広告）がブロックできないため、
+# 静的アセット用の s.yimg.jp に絞る
+s.yimg.jp
 yconnect.jp
 paypay.co.jp

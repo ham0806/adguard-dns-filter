@@ -32,6 +32,14 @@ iOS 版 AdGuard Pro 向けの個人用 DNS フィルタです。
 
 > **補足:** このフィルタは DNS レベル専用です。Safari 内の広告は AdGuard の **Safari 保護** 側で消すと、アプリの通信を壊さずに済みます。
 
+### Safari で Google 広告（`#google_vignette` 等）がブロックされない場合
+
+`pagead2.googlesyndication.com` や `googleads.g.doubleclick.net` は本フィルタに含まれていますが、iOS では通信がローカル VPN DNS を迂回すると広告がそのまま表示されます。以下を確認してください。
+
+1. **iCloud プライベートリレー / Safari「IP アドレスを非公開にする」**: 有効だと Safari の名前解決が Apple のリレー経由になり、AdGuard Pro のローカル VPN DNS フィルタをバイパスします。DNS フィルタだけで Safari の広告を止めたい場合はオフにしてください。
+2. **プライベートリレーを維持したい場合**: AdGuard Pro の **Safari 保護**（コンテンツブロッカー）を有効にし、iOS「設定 → アプリ → Safari → 機能拡張」で AdGuard をすべてオンにした上で、AdGuard ベースフィルタ・日本語フィルタ等を有効にしてください（Safari 保護はプライベートリレーと併用でき、`#google_vignette` や広告枠の非表示にも対応します）。
+3. **DNS の実装とフィルタ更新**: AdGuard Pro の `DNSの実装` が `ネイティブ` だとカスタム DNS フィルタは適用されません（`AdGuard` を選択）。また `DNS保護 → DNSフィルタ` で本フィルタがオンかつ最新に更新されていること、AdGuard の `DNSリクエスト` ログに `pagead2.googlesyndication.com` が「ブロック済み」として出ているかも確認してください。
+
 ## カスタマイズ
 
 ### 許可ドメインを追加する

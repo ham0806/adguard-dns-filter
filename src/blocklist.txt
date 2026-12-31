@@ -8,3 +8,56 @@
 #
 # 例:
 # tracker.example.com
+
+# Google 広告配信・品質検証（OISD Small 未収録分）
+# ※ googleadservices.com は検索スポンサーリンク遷移に影響するため除外
+# ※ 2mdn.net / imasdk.googleapis.com は動画プレイヤー再生への影響を避けるため除外
+ad.doubleclick.net
+adtrafficquality.google
+adservice.google.com
+adservice.google.co.jp
+googletagservices.com
+
+# 広告動画クリエイティブ配信 CDN（narimasu.tokyo / GameWith の広告枠で確認）
+irosig.io
+
+# Yahoo! JAPAN 広告配信（YDN）
+yads.c.yimg.jp
+
+# 国内アドネットワーク・SSP・Prebid・動画/オーバーレイ広告（GameWith 等で確認）
+flux-cdn.com
+adtdp.com
+amoad.com
+uncn.jp
+ladsp.com
+adingo.jp
+microad.jp
+gssprt.jp
+miyuki-web.net
+i-mobile.co.jp
+impact-ad.jp
+im-apps.net
+rise.enhance.co.jp
+static-rise.enhance.co.jp
+cs.fluctssp.smt.docomo.ne.jp
+
+# 海外 SSP・ヘッダービディング・動画広告・広告 ID 計測（OISD Small 未収録分）
+nexx360.io
+sparteo.com
+adnxs.com
+smadex.com
+rubiconproject.com
+rtbhouse.com
+intentiq.com
+springserve.com
+jp1media.com
+ust-ad.com
+goldspotmedia.com
+ltmsphrcl.net
+rtb.mx
+csdata3.com
+analytics.twitter.com
+aax-eu.amazon-adsystem.com
+s.amazon-adsystem.com
+s.c.appier.net
+pubmatic.bbvms.com
